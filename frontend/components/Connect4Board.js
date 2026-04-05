@@ -46,10 +46,11 @@ export default function Connect4Board({
                   {cell && (
                     <motion.span
                       className={`disc ${cell === "X" ? "pieceX" : "pieceO"}`}
-                      initial={{ y: -48, opacity: 0.2, scale: 0.7 }}
-                      animate={{ y: 0, opacity: 1, scale: 1 }}
-                      transition={{ type: "spring", stiffness: 190, damping: 16 }}
+                      initial={{ y: -(r + 1) * 120, opacity: 0 }}
+                      animate={{ y: 0, opacity: 1 }}
+                      transition={{ type: "spring", bounce: 0.45, duration: 0.8 }}
                     />
+
                   )}
                 </motion.div>
               </button>
